@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 背景圆形 -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+
+    <!-- 数独网格 -->
+    <!-- 外框 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M30,30 L78,30 L78,78 L30,78 Z" />
+
+    <!-- 垂直线 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M46,30 L46,78 M62,30 L62,78" />
+
+    <!-- 水平线 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M30,46 L78,46 M30,62 L78,62" />
+
+    <!-- 数字 "9" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,40 Q56,40 56,46 Q56,50 52,52 L56,58 L52,58 L48,52 L51,52 Q53,51 53,47 Q53,43 50,43 Q47,43 47,47 L44,47 Q44,40 50,40 Z" />
+</vector>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- [CG-5.1] 主题色 -->
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#FF5722</color>
+
+    <!-- [CG-5.1] 棋盘颜色 -->
+    <color name="board_background">#FFFFFF</color>
+    <color name="board_line_thin">#CCCCCC</color>
+    <color name="board_line_thick">#000000</color>
+
+    <!-- [CG-5.1] 格子颜色 -->
+    <color name="cell_selected">#BBDEFB</color>
+    <color name="cell_related">#E3F2FD</color>
+    <color name="cell_same_number">#FFF9C4</color>
+    <color name="cell_conflict">#FFCDD2</color>
+
+    <!-- [CG-5.1] 文字颜色 -->
+    <color name="text_fixed">#000000</color>
+    <color name="text_user">#2196F3</color>
+    <color name="text_note">#9E9E9E</color>
+    <color name="text_conflict">#F44336</color>
+
+    <!-- [CG-5.1] 按钮颜色 -->
+    <color name="button_normal">#EEEEEE</color>
+    <color name="button_pressed">#BDBDBD</color>
+</resources>

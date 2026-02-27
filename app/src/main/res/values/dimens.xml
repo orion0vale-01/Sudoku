@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- [CG-5.3] 棋盘尺寸 -->
+    <dimen name="board_padding">16dp</dimen>
+    <dimen name="board_line_thin">1dp</dimen>
+    <dimen name="board_line_thick">3dp</dimen>
+
+    <!-- [CG-5.3] 文字尺寸 -->
+    <dimen name="text_size_cell">24sp</dimen>
+    <dimen name="text_size_note">10sp</dimen>
+    <dimen name="text_size_button">16sp</dimen>
+
+    <!-- [CG-5.3] 按钮尺寸 -->
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_margin">8dp</dimen>
+
+    <!-- [CG-5.3] 间距 -->
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+</resources>

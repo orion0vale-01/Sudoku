@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="board_background">#FFFFFF</color>
+    <color name="board_line_thick">#000000</color>
+    <color name="board_line_thin">#CCCCCC</color>
+    <color name="button_normal">#EEEEEE</color>
+    <color name="button_pressed">#BDBDBD</color>
+    <color name="cell_conflict">#FFCDD2</color>
+    <color name="cell_related">#E3F2FD</color>
+    <color name="cell_same_number">#FFF9C4</color>
+    <color name="cell_selected">#BBDEFB</color>
+    <color name="colorAccent">#FF5722</color>
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="text_conflict">#F44336</color>
+    <color name="text_fixed">#000000</color>
+    <color name="text_note">#9E9E9E</color>
+    <color name="text_user">#2196F3</color>
+    <dimen name="board_line_thick">3dp</dimen>
+    <dimen name="board_line_thin">1dp</dimen>
+    <dimen name="board_padding">16dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_margin">8dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="text_size_button">16sp</dimen>
+    <dimen name="text_size_cell">24sp</dimen>
+    <dimen name="text_size_note">10sp</dimen>
+    <string name="app_name">Sudoku 2.0</string>
+    <string name="btn_check">检查</string>
+    <string name="btn_clear">清除</string>
+    <string name="btn_new_game">新游戏</string>
+    <string name="btn_restart">重新开始</string>
+    <string name="btn_undo">撤回</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_check_has_error">发现 %d 个错误</string>
+    <string name="dialog_check_no_error">没有问题！</string>
+    <string name="dialog_check_title">检查结果</string>
+    <string name="dialog_confirm">确定</string>
+    <string name="dialog_error_message">答案有误，请继续尝试</string>
+    <string name="dialog_error_title">提示</string>
+    <string name="dialog_new_game_message">当前游戏进度将丢失，确定开始新游戏吗？</string>
+    <string name="dialog_new_game_title">开始新游戏</string>
+    <string name="dialog_win_message">你成功完成了%s难度的数独！</string>
+    <string name="dialog_win_title">恭喜！</string>
+    <string name="difficulty_beginner">入门</string>
+    <string name="difficulty_easy">简单</string>
+    <string name="difficulty_expert">专家</string>
+    <string name="difficulty_hard">困难</string>
+    <string name="difficulty_medium">中等</string>
+    <style name="Theme.Sudoku" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorAccent</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimaryVariant</item>
+    </style>
+</resources>

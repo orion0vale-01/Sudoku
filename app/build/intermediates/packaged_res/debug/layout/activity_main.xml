@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/margin_medium"
+    android:background="@android:color/white">
+
+    <!-- 难度选择区域 -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_difficulty_beginner"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginEnd="@dimen/margin_small"
+                android:text="@string/difficulty_beginner"
+                android:textSize="@dimen/text_size_button" />
+
+            <Button
+                android:id="@+id/btn_difficulty_easy"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginEnd="@dimen/margin_small"
+                android:text="@string/difficulty_easy"
+                android:textSize="@dimen/text_size_button" />
+
+            <Button
+                android:id="@+id/btn_difficulty_medium"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginEnd="@dimen/margin_small"
+                android:text="@string/difficulty_medium"
+                android:textSize="@dimen/text_size_button" />
+
+            <Button
+                android:id="@+id/btn_difficulty_hard"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginEnd="@dimen/margin_small"
+                android:text="@string/difficulty_hard"
+                android:textSize="@dimen/text_size_button" />
+
+            <Button
+                android:id="@+id/btn_difficulty_expert"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/button_height"
+                android:text="@string/difficulty_expert"
+                android:textSize="@dimen/text_size_button" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- 数独棋盘 -->
+    <com.example.sudoku.view.SudokuBoardView
+        android:id="@+id/sudoku_board"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="@dimen/margin_medium"
+        android:layout_marginBottom="@dimen/margin_medium" />
+
+    <!-- 数字键盘 -->
+    <com.example.sudoku.view.NumberPadView
+        android:id="@+id/number_pad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_medium" />
+
+    <!-- 控制按钮区域 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btn_new_game"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/margin_small"
+            android:text="@string/btn_new_game"
+            android:textSize="@dimen/text_size_button" />
+
+        <Button
+            android:id="@+id/btn_restart"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/margin_small"
+            android:text="@string/btn_restart"
+            android:textSize="@dimen/text_size_button" />
+
+        <Button
+            android:id="@+id/btn_undo"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/margin_small"
+            android:text="@string/btn_undo"
+            android:textSize="@dimen/text_size_button" />
+
+        <Button
+            android:id="@+id/btn_clear"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/margin_small"
+            android:text="@string/btn_clear"
+            android:textSize="@dimen/text_size_button" />
+
+        <Button
+            android:id="@+id/btn_check"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:text="@string/btn_check"
+            android:textSize="@dimen/text_size_button" />
+    </LinearLayout>
+
+</LinearLayout>
